@@ -1,0 +1,13 @@
+menu "Trusted Fleet"
+    choice TF_STATE
+        prompt "What the board checks before installing a release"
+        default TF_STATE_D2
+        config TF_STATE_D0
+            bool "D0: nothing (baseline)"
+        config TF_STATE_D1
+            bool "D1: manifest signature and firmware hash"
+        config TF_STATE_D2
+            bool "D2: D1 plus version checks (anti-rollback)"
+            depends on BOOTLOADER_APP_ANTI_ROLLBACK
+    endchoice
+endmenu

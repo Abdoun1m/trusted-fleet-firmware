@@ -1,0 +1,7 @@
+# Name,     Type, SubType, Offset,   Size
+otadata,    data, ota,     0x10000,  0x2000
+emul_efuse, data, efuse,   0x12000,  0x2000
+nvs,        data, nvs,     0x14000,  0x6000
+ota_0,      app,  ota_0,   0x20000,  0x200000
+ota_1,      app,  ota_1,   0x220000, 0x200000
+inbox,      data, 0x40,    0x420000, 0x210000
